@@ -27,6 +27,10 @@ const Gallery = () => {
           <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&h=400&fit=crop&crop=center" alt="Men's facial treatment" />
           <img src="https://images.unsplash.com/photo-1622296089863-9a4bf4c8b5ae?w=600&h=400&fit=crop&crop=center" alt="Professional barber chair setup" />
           <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&h=400&fit=crop&crop=center" alt="Men's hair styling and finishing" />
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=400&fit=crop&crop=center" alt="Luxury salon reception area" />
+          <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop&crop=center" alt="Premium beauty treatment room" />
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&h=400&fit=crop&crop=center" alt="Elegant nail care station" />
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&h=400&fit=crop&crop=center" alt="Tranquil spa environment" />
         </div>
       </section>
     </div>
